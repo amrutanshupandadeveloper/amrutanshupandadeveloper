@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Amrutanshu Panda
 
-<!--
-**amrutanshupandadeveloper/amrutanshupandadeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Developer (MERN)
 
-Here are some ideas to get you started:
+💻 Tech Stack:
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Next.js
+- Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning:
+- Data Structures & Algorithms
+- MERN Stack Development
+
+📫 Contact Me
+
+- LinkedIn: https://linkedin.com/in/amrutanshu-panda-cse
+- Email: amrutanshu20003@gmail.com
+
+## My Goals
+
+- Become a Strong MERN Developer
+- Build Real World Projects
+- Get My First Software Developer Job
+
+⭐ Open to Internship & Full-Time Opportunities
